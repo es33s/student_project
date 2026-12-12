@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.welcome-page {
+    display: grid;
+    min-height: 100vh;
+    min-height: 100svh;
+    place-items: center;
+    overflow: hidden;
+    padding: 1.5rem;
+    color: #ffffff;
+    text-align: center;
+    background: linear-gradient(135deg, #123b5d, #087ab8);
+}
+
+.greeting {
+    width: 100%;
+}
+
+.project-name {
+    margin: 0 0 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+.typewriter {
+    width: 24ch;
+    max-width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    border-right: 0.08em solid #ffffff;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: clamp(1rem, 5vw, 2.4rem);
+    line-height: 1.4;
+    white-space: nowrap;
+    animation: typing 3s steps(24, end) forwards, cursor-blink 0.75s step-end infinite;
+}
+
+.tagline {
+    margin: 1.5rem 0 0;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 24ch;
+    }
+}
+
+@keyframes cursor-blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .typewriter {
+        width: auto;
+        overflow: visible;
+        border-right: 0;
+        white-space: normal;
+        animation: none;
+    }
+}
