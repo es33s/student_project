@@ -8,7 +8,7 @@ This project explores the importance of peace in building a better world. It hig
 
 Visit the project:
 
-[View Peace Project]()
+[View Peace Project](https://es33s.github.io/student_project/)
 
 ## Project Sections
 
