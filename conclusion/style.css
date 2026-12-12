@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --navy: #123b5d;
+    --blue: #087ab8;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-width: 320px;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100svh;
+    background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.48) 0%, rgba(255, 255, 255, 0.2) 45%, transparent 72%),
+        url("../preamble/peace-bg.png");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    width: calc(100% - 3rem);
+    max-width: 1280px;
+    min-height: 64px;
+    margin: 0 auto;
+    padding: 0.5rem 1.5rem;
+    background-color: rgba(255, 255, 255, 0.86);
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 18px rgba(18, 59, 93, 0.12);
+}
+
+.container h1 {
+    color: var(--navy);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 20px;
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav #active {
+    color: var(--white);
+    background-color: var(--blue);
+}
+
+.conclusion {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    width: min(100% - 3rem, 1000px);
+    margin: 0 auto;
+    padding: clamp(3rem, 10vh, 7rem) 0;
+    text-align: center;
+}
+
+.conclusion h2 {
+    margin-bottom: 1rem;
+    color: var(--navy);
+    font-size: clamp(2rem, 6vw, 3rem);
+    font-weight: 700;
+}
+
+.conclusion .sentence {
+    color: #222;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    font-weight: 500;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    header {
+        background-attachment: scroll;
+    }
+
+    .container {
+        justify-content: center;
+        width: calc(100% - 2rem);
+        padding: 0.75rem;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .conclusion {
+        width: calc(100% - 2rem);
+        padding: 3rem 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .container,
+    .conclusion {
+        width: calc(100% - 1.5rem);
+    }
+
+    nav a {
+        padding: 7px 8px;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

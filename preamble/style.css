@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --navy: #123b5d;
+    --blue: #087ab8;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100svh;
+    background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.48) 0%, rgba(255, 255, 255, 0.2) 45%, transparent 72%),
+        url("peace-bg.png");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 64px;
+    margin: 0 3rem;
+    padding: 0 1.5rem;
+    background-color: rgba(255, 255, 255, 0.78);
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 18px rgba(18, 59, 93, 0.12);
+}
+
+.container h1 {
+    color: var(--navy);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 20px;
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav #active {
+    color: var(--white);
+    background-color: var(--blue);
+}
+
+.header-content {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    width: min(100% - 6rem, 1280px);
+    margin: 0 auto;
+    padding: clamp(3rem, 8vw, 6rem) 0;
+}
+
+.title .peace {
+    color: var(--navy);
+    font-size: clamp(2.5rem, 7vw, 3.75rem);
+}
+
+.title .s2 {
+    color: var(--navy);
+    font-size: clamp(2rem, 5.5vw, 3.125rem);
+}
+
+.title .s3 {
+    color: var(--blue);
+    font-size: clamp(2rem, 5.5vw, 3.125rem);
+}
+
+.title .sentence {
+    max-width: 38ch;
+    margin-top: 1.5rem;
+    color: var(--navy);
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.team-section {
+    padding: clamp(2.5rem, 6vw, 5rem) 1.5rem 1.5rem;
+    background-color: #f3f8fb;
+}
+
+.team-content {
+    width: min(100%, 1100px);
+    margin: 0 auto;
+}
+
+.team-content h2 {
+    margin-bottom: 1.5rem;
+    color: var(--navy);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    text-align: center;
+}
+
+.team-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 1rem;
+    list-style: none;
+}
+
+.team-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    min-height: 110px;
+    padding: 1.25rem;
+    border: 1px solid rgba(18, 59, 93, 0.1);
+    border-radius: 12px;
+    background-color: var(--white);
+    box-shadow: 0 4px 14px rgba(18, 59, 93, 0.08);
+}
+
+.team-list strong {
+    color: var(--navy);
+}
+
+.team-list span {
+    color: #334b5d;
+}
+
+.copyright {
+    margin-top: 2rem;
+    color: #526674;
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        margin: 0 1.5rem;
+        padding: 0.5rem 1rem;
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        background-attachment: scroll;
+    }
+
+    .container {
+        align-items: center;
+        flex-direction: column;
+        gap: 0.25rem;
+        margin: 0 1rem;
+        padding: 0.75rem 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .header-content {
+        width: calc(100% - 3rem);
+    }
+}
+
+@media (max-width: 420px) {
+    .container {
+        margin: 0 0.5rem;
+        padding: 0.75rem;
+    }
+
+    nav a {
+        padding: 7px 8px;
+        font-size: 13px;
+    }
+
+    .header-content {
+        width: calc(100% - 2rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
